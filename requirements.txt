@@ -1,0 +1,5 @@
+aiohttp
+feedparser
+dotenv
+groq
+python-telegram-bot
